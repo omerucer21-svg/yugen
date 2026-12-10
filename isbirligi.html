@@ -100,6 +100,9 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;font-family:'Zen Kak
 </main>
 <footer><span>© 2026 Yugen</span></footer>
 </div>
+<style>#toTop[hidden]{display:none!important}#toTop:hover{transform:translateY(-2px)}#toTop:focus-visible{outline:3px solid var(--focus,#E8806C);outline-offset:3px}@media print{#toTop{display:none!important}}</style>
+<button type="button" id="toTop" aria-label="Sayfanın başına dön" data-en="Back to top" data-tr="Sayfanın başına dön" hidden style="position:fixed;z-index:15;right:max(16px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));width:52px;height:52px;display:grid;place-items:center;padding:0;border:1px solid var(--line2,rgba(243,236,228,.42));border-radius:50%;background:var(--bg,#15172B);color:var(--fg,#F3ECE4);cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.28)"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(function(){var b=document.getElementById("toTop");if(!b)return;function u(){var s=(window.scrollY||document.documentElement.scrollTop)>700;if(b.hidden===s)b.hidden=!s;}window.addEventListener("scroll",u,{passive:true});u();b.addEventListener("click",function(){var r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;window.scrollTo({top:0,behavior:r?"auto":"smooth"});try{(document.querySelector("a[href],button")||document.body).focus({preventScroll:true});}catch(e){}});})();</script>
 </div>
 <script>
 (function(){"use strict";
@@ -107,7 +110,7 @@ var T={"tr": {"back": "Siteye dön", "h1": "İş birlikleri", "lead": "Avrupa'y�
 var root=document.getElementById("root");
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
 var th=store("yugen-theme");if(th==="light"){root.className="th-light";document.body.style.background="#F4EFE9";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#F4EFE9");}
-function setLang(l){var d=T[l]||T.tr;document.documentElement.lang=l;
+function setLang(l){var d=T[l]||T.tr;document.documentElement.lang=l;var tt=document.getElementById("toTop");if(tt)tt.setAttribute("aria-label",tt.getAttribute(l==="en"?"data-en":"data-tr"));
 document.querySelectorAll("[data-t]").forEach(function(e){var k=e.getAttribute("data-t");if(d[k]!==undefined)e.textContent=d[k];});
 document.querySelectorAll(".lg").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l?"true":"false");});
 var mb=document.getElementById("mailBtn");if(mb)mb.href="mailto:omerucer21@gmail.com?subject="+encodeURIComponent(d.subj);

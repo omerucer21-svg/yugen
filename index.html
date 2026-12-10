@@ -44,6 +44,13 @@
 .pring{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;border:1.5px solid #C9372C;opacity:0;pointer-events:none}
 .plab{position:absolute;left:12px;top:-12px;white-space:nowrap;padding:2px 8px;font-family:'Zen Kaku Gothic New','Noto Naskh Arabic',system-ui,sans-serif;font-size:12px;font-weight:500;line-height:1.5;background:var(--bg);color:var(--fg);border:1px solid var(--line2);border-radius:2px;opacity:0;transform:translate3d(0,4px,0);transition:opacity .2s,transform .2s;pointer-events:none}
 .pin:hover .plab{opacity:1;transform:none}
+.sl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.sl.on{opacity:1}
+.hImg .sl0{position:relative;inset:auto;height:auto;opacity:0}
+.hImg .sl0.on{opacity:1}
+.hdot{display:flex;align-items:center;width:30px;height:32px;padding:0;border:0;background:transparent;cursor:pointer}
+.hdot span{display:block;width:100%;height:3px;border-radius:2px;background:var(--hfg);opacity:.35}
+.hdot[aria-current="true"] span{opacity:1}.hdot:hover span{opacity:.75}
 .th-dark{--now:#5FD3A4}.th-light{--now:#1E8C62}
 .pin.now{z-index:2}
 .pin.now .pdot{left:-7px;top:-7px;width:14px;height:14px;background:var(--now)}
@@ -120,13 +127,9 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,te
 .pring{animation:pulse 2.6s ease-out infinite}
 @keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
 .kb{animation:kb 2.8s cubic-bezier(.2,.7,.2,1) both}
-.sl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transform-origin:50% 100%;transition:opacity 1.6s ease,transform 1.6s ease}
-.sl.on{opacity:1;transform:scale(1);transition:opacity 1.6s ease,transform 9s linear}
-.hImg .sl0{position:relative;inset:auto;height:auto;opacity:0;transition:opacity 1.6s ease}
-.hImg .sl0.on{opacity:1}
-.hdot{display:flex;align-items:center;width:30px;height:32px;padding:0;border:0;background:transparent;cursor:pointer}
-.hdot span{display:block;width:100%;height:3px;border-radius:2px;background:var(--hfg);opacity:.35;transition:opacity .3s}
-.hdot[aria-current="true"] span{opacity:1}.hdot:hover span{opacity:.75}
+.sl{transform:scale(1.06);transform-origin:50% 100%;transition:opacity 1.6s ease,transform 1.6s ease}
+.sl.on{transform:scale(1);transition:opacity 1.6s ease,transform 9s linear}
+.hImg .sl0{transform:none;transition:opacity 1.6s ease}
 @keyframes lu{from{opacity:0;transform:translate3d(0,40px,0)}}
 .lu{animation:lu 1s cubic-bezier(.2,.7,.2,1) .2s both}
 .lu2{animation-delay:.32s}

@@ -32,5 +32,10 @@ window.YUGEN_CONFIG = {
   instagramFeedUrl: "",
 
   /* Haritada işaretli ülkeler (virgülle ayır). */
-  countries: "Türkiye, Almanya, İtalya, Macaristan, İngiltere, Fransa, Hollanda"
+  countries: "Türkiye, Almanya, İtalya, Macaristan, İngiltere, Fransa, Hollanda",
+
+  /* Şu an bulunduğun ülke: haritada farklı renkte görünür.
+     Yeni bir ülkeye geçince sadece burayı değiştir (ör. "İtalya").
+     Boş bırakırsan ("") gizlenir. */
+  currentCountry: "Türkiye"
 };

@@ -6,7 +6,7 @@
 window.YUGEN_CONFIG = {
 
   /* İletişim formu mesajlarının gideceği e-posta adresin. */
-  contactEmail: "",
+  contactEmail: "omerucer21@gmail.com",
 
   /* (İsteğe bağlı) formspree.io'dan aldığın form kimliği, ör. "xyzabcd".
      Doldurursan mesajlar e-posta uygulaması açılmadan doğrudan sana gelir. */

@@ -294,9 +294,15 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,te
 @media (max-width:640px){.bslide{flex-basis:88%}.btrack{gap:12px}}
 </style>
 <section id="blog" aria-labelledby="blogH" style="max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,56px) clamp(72px,8vw,120px);box-sizing:border-box">
-  <h2 id="blogH" style="margin:0 0 24px;font-size:clamp(32px,3.6vw,48px);font-weight:500">Blog</h2>
-  <div style="display:grid;gap:14px;font-family:'Zen Kaku Gothic New',system-ui,sans-serif;font-size:17px">
-    <a href="blog/italya-ticari-vize.html">İtalya Ticari Vizesi: Davet Mektubu, Şirket Evrakları ve Başvuru</a>
+  <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px;margin:0 0 36px">
+    <h2 id="blogH" class="rv" style="margin:0;font-size:clamp(38px,4.4vw,64px);font-weight:500;line-height:1.1;letter-spacing:-.01em">Blog</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px">
+    <a class="ob" href="blog/italya-ticari-vize.html" style="display:flex;flex-direction:column;gap:8px;padding:22px 24px;border:1px solid var(--line2);border-radius:16px;background:var(--surf);text-decoration:none;color:var(--fg)">
+      <span style="font-family:'Zen Kaku Gothic New','Noto Naskh Arabic',system-ui,sans-serif;font-size:13px;color:var(--accent)">Blog · İtalya</span>
+      <strong style="font-size:21px;font-weight:500;line-height:1.35">İtalya Ticari Vizesi</strong>
+      <span style="font-family:'Zen Kaku Gothic New','Noto Naskh Arabic',system-ui,sans-serif;font-size:15px;line-height:1.6;color:var(--muted2)">Davet mektubu, şirket evrakları ve iDATA başvuru adımları.</span>
+    </a>
   </div>
 </section>
 <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:0 0 28px"><h2 id="blogH" class="rv" style="margin:0;font-size:clamp(38px,4.4vw,64px);font-weight:500;line-height:1.1;letter-spacing:-.01em"><span data-t="blH">Blog</span></h2><div style="display:flex;gap:10px"><button type="button" class="bnav" data-dir="-1" data-taria="blPv" aria-label="Önceki"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="bnav" data-dir="1" data-taria="blNx" aria-label="Sonraki"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div></div>

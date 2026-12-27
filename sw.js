@@ -1,7 +1,7 @@
 /* Yugen: siteyi telefona yüklenebilir ve internetsiz açılabilir yapar.
    Sayfa ve config.js her açılışta önce internetten alınır (değişiklikler hemen görünür);
    fotoğraflar ve yazı tipleri ilk görüldükten sonra telefonda saklanır. */
-const CACHE = "yugen-v1";
+const CACHE = "yugen-v2";
 const CORE = [
   "./",
   "config.js",
@@ -9,7 +9,7 @@ const CORE = [
   "icon-192.png",
   "icon-512.png",
   "assets/favicon.svg",
-  "assets/paris-panorama.jpg"
+  "assets/h-paris-1200.jpg"
 ];
 
 self.addEventListener("install", (event) => {
